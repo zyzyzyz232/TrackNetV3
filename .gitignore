@@ -1,0 +1,16 @@
+# Virtual environment
+TrackNet_V3/
+tutorial-env/
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# Local experiment / prediction outputs
+exp_debug/
+*.pt
+!**/model*.pt
