@@ -1,0 +1,27 @@
+# Virtual environments
+TrackNet_V3/
+tutorial-env/
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Local experiment outputs (keep tracked seeds under exp/ if committed intentionally)
+*.pt
+*.pth
+*.h5
+*.log
