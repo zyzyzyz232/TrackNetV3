@@ -53,24 +53,38 @@ cudnn = 8.9.0 or others (在windows下cudnn裡的檔案請全部拖進cuda中，
 
 # 安裝步驟 : 
 
-請先檢查有沒有 tutorial-env 的資料夾，有的話請先整個刪除，重新安裝虛擬環境
+虛擬環境名稱為 `TrackNet_V3`。若目錄已存在，請先刪除後再重新安裝。
+
+**一鍵安裝（推薦，Linux/macOS）:**
+
+```shell
+bash setup_env.sh
+source TrackNet_V3/bin/activate
+```
+
+腳本會使用 Python 3.9 建立 `TrackNet_V3`，並依是否偵測到 NVIDIA GPU 安裝 PyTorch（CUDA 11.7 或 CPU），再安裝 `tensorflow<2.11` 與 `requirements.txt`。
 
 only Windows :
 1.     python 3.9.4安裝時要 Add Python 3.9 to PATH
 2.     tensorflow安裝前，請先在 Windows 上啟用長路徑
 3.     tensorflow安裝前，要下載並安裝Microsoft Visual C++ Redistributable for Visual Studio 2015、2017 和 2019 。
 
-安裝虛擬環境 : 
+手動安裝虛擬環境 : 
 
 ```shell
-python -m venv tutorial-env
+python -m venv TrackNet_V3
+# Windows: TrackNet_V3\Scripts\activate
+# Linux/macOS:
+source TrackNet_V3/bin/activate
 ```
 
 安裝pytorch(cuda11.7) : 
 
 ```shell
 pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu117
-```           
+```
+
+（無 GPU 時可改用 CPU 版：`pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu`）
 
 安裝tensorflow-GPU(大概會安裝tensorflow==2.10.0) : 
 
